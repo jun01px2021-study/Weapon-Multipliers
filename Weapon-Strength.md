@@ -1,4 +1,5 @@
 List of Weapon and their strength
+Technical Limitation : Because TF2 damage number is 16bit type signed integer, the numbers are capped at 32768, anything goes above it will loop back to the first number (probably cases for vanilla tf2, idk about other)
 
 # Label
 
@@ -52,6 +53,7 @@ List of Weapon and their strength
 | Equalizer | Soldier | Melee | Strong/Very-Strong | 16575-53363? | Block healing when held, deal increased dmg as hp gets lower |
 | Escape Plan | Soldier | Melee | Very-Weak | 65 | Grant Fast Movement Speed when Held |
 | Market Garden | Soldier | Melee | Very-Weak | 65 | always crit/has extremele long melee range/extremely slow swing speed |
+| Disciplinary Action | Soldier | Melee | None/Spcial | 0 | This weapon does not deal damage/grant speedboost when hit/massive melee range |
 | Pain Train | Soldier/Demoman | Melee | Very-Weak | 65 | Grant +1000? capture rate with massive bullet vulnerability |
 | Half-Zatoichi | Soldier/Demoman | Melee | Very-Weak/Special | 65+Varies | cannot sheathe without drawing blood/insta kill player with this weapon |
 | Ham Shank/Bat outta Hell/Conscientious Objector/Freedom Staff/Frying Pan/Memory Maker/Necro Smasher | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity/Grant various effect depending on what is worn |
