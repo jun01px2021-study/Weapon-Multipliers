@@ -32,3 +32,8 @@ List of Weapon and their strength
 | Candy Cane | Scout | Melee | Very Weak | 35 | Drops Large Health kit on kill |
 | Holy Mackerel | Scout | Melee | Very Weak+Special | 35 | on hit : move player camera by 120degree |
 | Sandman | Scout | Melee | Very Weak+Special | 35+15 | can throw ball, long range hit slows target/grants -15000 hp |
+| Atomizer | Scout | Melee | None |  | Cannot be drawn/Grants near infinite air jump when held |
+| Sun on a Stick | Scout | Melee | Medicore | 2267 | Grants Fire damage immunity/can only damage enemies while on fire (always crit) |
+| Warp Assassin | Scout | Melee | None+Special | 0+19?+4 | Melee deals no damage, ball damage varies, does bleed on ball hit |
+| Unarmed Combat | Scout | Melee | Weak | 385 | Stock Reskin, Inherits Holy mackerel effect |
+| Ham Shank | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity |
