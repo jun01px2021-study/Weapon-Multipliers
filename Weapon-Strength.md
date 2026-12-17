@@ -36,4 +36,5 @@ List of Weapon and their strength
 | Sun on a Stick | Scout | Melee | Medicore | 2267 | Grants Fire damage immunity/can only damage enemies while on fire (always crit) |
 | Warp Assassin | Scout | Melee | None+Special | 0+19?+4 | Melee deals no damage, ball damage varies, does bleed on ball hit |
 | Unarmed Combat | Scout | Melee | Weak | 385 | Stock Reskin, Inherits Holy mackerel effect |
-| Ham Shank | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity |
+| Ham Shank/Bat outta Hell/Conscientious Objector/Freedom Staff/Frying Pan/Memory Maker/Necro Smasher | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity/Grant various effect depending on what is worn |
+| Prinny Machete/Saxxy/Golden Frying Pan | All-Class | Melee | Weak | 280-520 | Grant Fall Damage Immunity/Grant various effect depending on what is worn |
