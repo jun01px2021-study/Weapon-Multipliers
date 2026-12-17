@@ -38,6 +38,10 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Phlogistinator | Pyro | Primary | Very Weak/Special | 3-12+4 | Inflict Afterburn on hit/Mmmph Mechanics : on full bar, taunt to get crits |
 | Backburner | Pyro | Primary | Very Weak/Special | 3-12+4 | crit on behind/Inflict Afterburn on hit |
 | Dragon Fury | Pyro | Primary | Very Weak/Special | 30-90+4 | on hit burning enemies : deal 3x damage/inflict afterburn on hit |
+| Grenade Launcher | Demoman | Primary | Very-Weak/Weak | 30-100 | Stock |
+| Loch-n-Load | Demoman | Primary | Strong | 20100 | grenades shatter on hitting surface |
+| Iron Bomber | Demoman | Primary | Weak-Medicore | 300-1000 | grenade have very little bounce and roll |
+| Loose Cannon | Demoman | Primary | Very-Weak | 30-50 | Double Donk! |
 | Pistol | Scout/Engineer | Secondary | Very-Weak | 8-22 | Stock |
 | Pretty Boy Pocket Pistol | Scout | Seconary | Very-Weak | 8-22 | 100% Firing Speed |
 | Winger | Scout | Secondary | Medicore | 1188-3356? | Has a very high jump when held |
@@ -51,6 +55,10 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Detonator | Pyro | Secondary | Very-Weak/Special | 11?-30+4 | extreme self damage/inflict afterburn |
 | Scorch Shot | Pyro | Secondary | None/Special | 0+4 | Direct hit inflict afterburn damage |
 | Gas Passer | Pyro | Secondary | None/Special | 0+350 | Douse enemies with gas/on hit : ignite explosive and deal 350 true damage |
+| Sticky Launcher | Demoman | Secondary | Very-Weak/Weak | 64-136? | Stock |
+| Scottish Resistance | Demoman | Secondary | Very-Weak/Weak | 64-136? | Very High Stickies arm time/max 80 stickies |
+| Sticky Jumper | Demoman | Secondary | None | 0 | Huge Ammo/Clip size/Max 80 stickies |
+| Quickie Laumcher | Demoman | Secondary | Weak/Very-Strong | 525?-53222? | Meta if you know how to hold m1/no stickies arm time/instant charge |
 | Bat | Scout | Melee | Weak | 385 | Stock |
 | Fan O'War | Scout | Melee | Very-Weak | 6 | Enemies hit with this weapon are marked for death |
 | Boston Basher | Scout | Melee | Very-Weak/Special | 35+4 | On hit : Bleed/ On hit : self hit/Has extremely long bleed duration |
@@ -76,5 +84,6 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Neon Annihilator | Pyro | Melee | None | 0 | Cannot deal damage | 
 | Third Degree | Pyro | Melee | Very-Weak | 65 | on hit : damages anything that heals the target |
 | Sharpened Volcano Fragment | Pyro | Melee | Very-Weak/Special | 1+4000 | Inflict Afterburn on hit |
+| Bottle | Demoman | Melee | Very-Weak | 65 | Stock/Bottol |
 | Ham Shank/Bat outta Hell/Conscientious Objector/Freedom Staff/Frying Pan/Memory Maker/Necro Smasher | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity/Grant various effect depending on what is worn |
 | Prinny Machete/Saxxy/Golden Frying Pan | All-Class | Melee | Weak | 280-520 | Grant Fall Damage Immunity/Grant various effect depending on what is worn |
