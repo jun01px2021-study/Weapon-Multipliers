@@ -1,4 +1,5 @@
 List of Weapon and their strength
+
 Technical Limitation : Because TF2 damage number is 16bit type signed integer, the numbers are capped at 32768, anything goes above it will loop back to the first number (probably cases for vanilla tf2, idk about other)
 
 # Label
@@ -31,6 +32,12 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Direct Hit | Soldier | Primary | Medicore/Very-Strong | 5964-46843? | has very fast firing/reload rate |
 | Liberty Launcher | Soldier | Primary | Very-Weak/Weak | 30-76? | projectile speed is too high that rocket start to deviate |
 | Airstrike | Soldier | Primary | Very-Weak/Weak | 20-95? | grant clipsize every kill/-99% blast radius |
+| Flamethrower/Nostromo Napalmer | Pyro | Primary | Very Weak/Special | 3-12+4 | Stock/Inflict Afterburn on hit |
+| Degreaser | Pyro | Primary | Very Weak/Special | 3-12+4 | Inflict Afterburn on hit/Longer Flame Range/Cannot airblast |
+| Rainblower | Pyro | Primary | Very Weak/Special | 3-12+4 | Inflict Afterburn on hit/Airblast destroy projectiles |
+| Phlogistinator | Pyro | Primary | Very Weak/Special | 3-12+4 | Inflict Afterburn on hit/Mmmph Mechanics : on full bar, taunt to get crits |
+| Backburner | Pyro | Primary | Very Weak/Special | 3-12+4 | crit on behind/Inflict Afterburn on hit |
+| Dragon Fury | Pyro | Primary | Very Weak/Special | 30-90+4 | on hit burning enemies : deal 3x damage/inflict afterburn on hit |
 | Pistol | Scout/Engineer | Secondary | Very-Weak | 8-22 | Stock |
 | Pretty Boy Pocket Pistol | Scout | Seconary | Very-Weak | 8-22 | 100% Firing Speed |
 | Winger | Scout | Secondary | Medicore | 1188-3356? | Has a very high jump when held |
@@ -38,7 +45,12 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Shotgun | Soldier/Pyro/Heavy/Engineer | Secondary | Very-Weak/Weak | 10-267? | Stock |
 | Righteous Bison | Soldier | Secondary | Very-Weak | 11-24 | Innate Pierce |
 | Reserve Shooter | Soldier/Pyro | Seconary | Very-Weak | 3-91? | Minicrit on flying target |
-| Panic Attack | Soldier/Pyro/Heavy/Engineer | Very-Weak | 1-54? | highly inaccurate |
+| Panic Attack | Soldier/Pyro/Heavy/Engineer | Secondary | Very-Weak | 1-54? | highly inaccurate |
+| Flare gun | Pyro | Secondary | Very-Strong/Special | ???+4 | Can't be measured at this time/only damages burning enemies |
+| Manmelter | Pyro | Secondary | Very-Weak/Special | 30+4 | alt-fire : absorb burning teammate to get crits |
+| Detonator | Pyro | Secondary | Very-Weak/Special | 11?-30+4 | extreme self damage/inflict afterburn |
+| Scorch Shot | Pyro | Secondary | None/Special | 0+4 | Direct hit inflict afterburn damage |
+| Gas Passer | Pyro | Secondary | None/Special | 0+350 | Douse enemies with gas/on hit : ignite explosive and deal 350 true damage |
 | Bat | Scout | Melee | Weak | 385 | Stock |
 | Fan O'War | Scout | Melee | Very-Weak | 6 | Enemies hit with this weapon are marked for death |
 | Boston Basher | Scout | Melee | Very-Weak/Special | 35+4 | On hit : Bleed/ On hit : self hit/Has extremely long bleed duration |
@@ -55,6 +67,9 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Market Garden | Soldier | Melee | Very-Weak | 65 | always crit/has extremele long melee range/extremely slow swing speed |
 | Disciplinary Action | Soldier | Melee | None/Spcial | 0 | This weapon does not deal damage/grant speedboost when hit/massive melee range |
 | Pain Train | Soldier/Demoman | Melee | Very-Weak | 65 | Grant +1000? capture rate with massive bullet vulnerability |
-| Half-Zatoichi | Soldier/Demoman | Melee | Very-Weak/Special | 65+Varies | cannot sheathe without drawing blood/insta kill player with this weapon |
+| Half-Zatoichi | Soldier/Demoman | Melee | Very-Weak/Special | 65+Varies | requires 50000 hp to unsheathe/insta kill player with this weapon |
+| Fire axe | Pyro | Melee | Very-Weak/Special | 65+4 | Stock/Inflict Bleed on hit |
+| Powerjack | Pyro | Melee | Very-Weak | 65 | Grants Max movement speed/take massively increased damage from all sources |
+| Back Scratcher | Pyro | Melee | Very-Strong | 163150 | Cannot be healed, pack full heal regardless of what size it is |
 | Ham Shank/Bat outta Hell/Conscientious Objector/Freedom Staff/Frying Pan/Memory Maker/Necro Smasher | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity/Grant various effect depending on what is worn |
 | Prinny Machete/Saxxy/Golden Frying Pan | All-Class | Melee | Weak | 280-520 | Grant Fall Damage Immunity/Grant various effect depending on what is worn |
