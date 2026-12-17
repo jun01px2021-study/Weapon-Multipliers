@@ -19,9 +19,16 @@ List of Weapon and their strength
 | Scattergun | Scout | Primary | Very Weak-Weak | 3-105? | Stock |
 | Force-a-Nature | Scout | Primary | Very Weak-Medicore | 3-1098? | Massive Knockback on hit |
 | Back Scatter | Scout | Primary | Very-Weak | 3-10? | This weapon is highly inaccurate |
+| Baby Face's Blaster | Scout | Primary | Very Weak-Weak | 3-105? | Boost Mechanics : deal damage to gain boost/on hit : looses boost/on doublejump : looses boost |
+| Soda Popper | Scout | Primary | Very Weak-Weak | 10-313? | has very fast reload/firing speed/ Hype Boost mechanics : grants mulitple air jump |
+| Shortstop | Scout | Primary | Very Weak-Weak | 6-72 | grants +250000 hp/has greantly increased push force from airblast and damage |
 | Pistol | Scout/Engineer | Secondary | Very Weak | 8-22 | Stock |
 | Pretty Boy Pocket Pistol | Scout | Seconary | Very Weak | 8-22 | 100% Firing Speed |
 | Winger | Scout | Secondary | Medicore | 1188-3356? | Has a very high jump when held |
+| Flying Guillotine | Scout | Secondary | Very Weak+Special | 50+4 | This weapon deals true damage/on hit : bleed/this weapon has instant charge rate |
 | Bat | Scout | Melee | Weak | 385 | Stock |
 | Fan O'War | Scout | Melee | Very Weak | 6 | Enemies hit with this weapon are marked for death |
 | Boston Basher | Scout | Melee | Very Weak+Special | 35+4 | On hit : Bleed/ On hit : self hit/Has extremely long bleed duration |
+| Candy Cane | Scout | Melee | Very Weak | 35 | Drops Large Health kit on kill |
+| Holy Mackerel | Scout | Melee | Very Weak+Special | 35 | on hit : move player camera by 120degree |
+| Sandman | Scout | Melee | Very Weak+Special | 35+15 | can throw ball, long range hit slows target/grants -15000 hp |
