@@ -68,8 +68,13 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Disciplinary Action | Soldier | Melee | None/Spcial | 0 | This weapon does not deal damage/grant speedboost when hit/massive melee range |
 | Pain Train | Soldier/Demoman | Melee | Very-Weak | 65 | Grant +1000? capture rate with massive bullet vulnerability |
 | Half-Zatoichi | Soldier/Demoman | Melee | Very-Weak/Special | 65+Varies | requires 50000 hp to unsheathe/insta kill player with this weapon |
-| Fire axe | Pyro | Melee | Very-Weak/Special | 65+4 | Stock/Inflict Bleed on hit |
+| Fire axe/Lolichop | Pyro | Melee | Very-Weak/Special | 65+4 | Stock/Inflict Bleed on hit |
 | Powerjack | Pyro | Melee | Very-Weak | 65 | Grants Max movement speed/take massively increased damage from all sources |
 | Back Scratcher | Pyro | Melee | Very-Strong | 163150 | Cannot be healed, pack full heal regardless of what size it is |
+| Axetinguisher/Postal Pummeler | Pyro | Melee | None | 0 | Unable to deal damage with this weapon, cannot be measured |
+| Homewrecker | Pyro | Melee | None+Special | 0+??? | Instakill Building/Immune to sentry bullet dmg |
+| Neon Annihilator | Pyro | Melee | None | 0 | Cannot deal damage | 
+| Third Degree | Pyro | Melee | Very-Weak | 65 | on hit : damages anything that heals the target |
+| Sharpened Volcano Fragment | Pyro | Melee | Very-Weak/Special | 1+4000 | Inflict Afterburn on hit |
 | Ham Shank/Bat outta Hell/Conscientious Objector/Freedom Staff/Frying Pan/Memory Maker/Necro Smasher | Multi-class | Melee | Weak | 280-520 | Grants Fall Damage Immunity/Grant various effect depending on what is worn |
 | Prinny Machete/Saxxy/Golden Frying Pan | All-Class | Melee | Weak | 280-520 | Grant Fall Damage Immunity/Grant various effect depending on what is worn |
