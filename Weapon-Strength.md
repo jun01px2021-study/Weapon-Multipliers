@@ -11,3 +11,8 @@ List of Weapon and their strength
 | 4 | Strong | 10001-25000 | 30003-75000 |  |
 | 5 | Very Strong | 25001+ | Varies |  |
 | 6 | Special | Varies | Varies | Buff/Debuff/Backstab |
+
+# Weapon List
+
+| Weapon | Class | Type | Rating | Actual Number | Note |
+| --- | --- | --- | --- | --- | --- |
