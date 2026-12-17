@@ -26,7 +26,7 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Shortstop | Scout | Primary | Very-Weak/Weak | 6-72 | grants +250000 hp/has greantly increased push force from airblast and damage |
 | Rocket Launcher/Original | Soldier | Primary | Very-Weak/Weak | 43-107? | has very fast firing/reload rate |
 | Rocket Jumper | Soldier | Primary | None | 0 | Grant Massive Clipsize/Ammo |
-| Beggar Bazooka | Primary | Very-Weak/Weak | 43-107? | Big Clipsize with ammo/high random projectile deviation |
+| Beggar Bazooka | Soldier | Primary | Very-Weak/Weak  | 43-107? | Big Clipsize with ammo/high random projectile deviation |
 | Cow Mangler 5000 | Primary | Very-Weak/Weak/Special | 43-107?+1200 | Alt-Fire inflict minicrit/burn |
 | Black Box | Soldier | Primary | Very-Weak/Weak | 43-107? | massive heal on hit |
 | Direct Hit | Soldier | Primary | Medicore/Very-Strong | 5964-46843? | has very fast firing/reload rate |
@@ -46,7 +46,7 @@ Technical Limitation : Because TF2 damage number is 16bit type signed integer, t
 | Righteous Bison | Soldier | Secondary | Very-Weak | 11-24 | Innate Pierce |
 | Reserve Shooter | Soldier/Pyro | Seconary | Very-Weak | 3-91? | Minicrit on flying target |
 | Panic Attack | Soldier/Pyro/Heavy/Engineer | Secondary | Very-Weak | 1-54? | highly inaccurate |
-| Flare gun | Pyro | Secondary | Very-Strong/Special | ???+4 | Can't be measured at this time/only damages burning enemies |
+| Flare gun | Pyro | Secondary | Very-Strong/Special | 180000?+4 | inflict afterburn on hit/only damages burning enemies |
 | Manmelter | Pyro | Secondary | Very-Weak/Special | 30+4 | alt-fire : absorb burning teammate to get crits |
 | Detonator | Pyro | Secondary | Very-Weak/Special | 11?-30+4 | extreme self damage/inflict afterburn |
 | Scorch Shot | Pyro | Secondary | None/Special | 0+4 | Direct hit inflict afterburn damage |
